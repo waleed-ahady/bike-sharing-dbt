@@ -1,0 +1,28 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# dbt
+target/
+logs/
+dbt_packages/
+
+# Database files
+*.duckdb
+*.duckdb.wal
+
+# Downloaded data
+data/*
+!data/.gitkeep
+
+# Environment variables
+.env
+.env.*
+
+# IDE
+.vscode/
+
+# Operating system
+.DS_Store
+Thumbs.db

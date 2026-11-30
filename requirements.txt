@@ -1,0 +1,6 @@
+dbt-core>=1.10.5,<1.11
+dbt-duckdb>=1.9,<1.11
+duckdb>=1.2,<2
+streamlit>=1.40,<2
+pandas>=2.2,<3
+altair>=5,<6

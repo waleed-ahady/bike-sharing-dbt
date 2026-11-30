@@ -1,0 +1,8 @@
+bike_sharing:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: data/bike_sharing.duckdb
+      schema: analytics
+      threads: 2

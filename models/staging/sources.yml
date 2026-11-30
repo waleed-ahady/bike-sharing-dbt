@@ -1,0 +1,16 @@
+version: 2
+sources:
+  - name: bike_raw
+    schema: raw
+    description: Original CSV files from the UCI Bike Sharing dataset.
+    tables:
+      - name: hour
+        description: One recorded hour per row.
+        columns:
+          - name: instant
+            data_tests: [unique, not_null]
+      - name: day
+        description: One day per row, used to check hourly totals.
+        columns:
+          - name: instant
+            data_tests: [unique, not_null]

@@ -1,0 +1,22 @@
+version: 2
+models:
+  - name: fct_hourly_rentals
+    description: One row per recorded hour, with rental counts and weather.
+    columns:
+      - name: hour_id
+        data_tests: [unique, not_null]
+      - name: rental_at
+        data_tests: [unique, not_null]
+      - name: total_rentals
+        data_tests: [not_null]
+  - name: mart_daily_rentals
+    description: Daily totals calculated from the hourly fact table.
+    columns:
+      - name: rental_date
+        data_tests: [unique, not_null]
+      - name: total_rentals
+        data_tests: [not_null]
+  - name: mart_hourly_patterns
+    description: Rental counts by date, hour and working-day flag.
+  - name: mart_weather_rentals
+    description: Rental counts and observed hours by date and weather.
